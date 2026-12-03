@@ -1,16 +1,19 @@
-## Hi there 👋
 
-<!--
-**saleh-heydarzadeh/saleh-heydarzadeh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Mohammad Saleh Heydarzadeh 👋
 
-Here are some ideas to get you started:
+### Web Designer | WordPress & Elementor | HTML & CSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a web designer and programmer passionate about building modern websites, learning new technologies, and improving my development skills.
+
+## 🛠️ Skills & Technologies
+
+![My Skills](https://skillicons.dev/icons?i=html,css,wordpress,git,github&perline=5)
+
+## 🚀 My Projects
+
+- [Trisa Cafe](https://github.com/saleh-heydarzadeh/trisa-cafe)
+
+## 🌐 Connect with me
+
+- [LinkedIn](https://www.linkedin.com/in/saleh-heydarzadeh/)
+- [GitHub](https://github.com/saleh-heydarzadeh)
