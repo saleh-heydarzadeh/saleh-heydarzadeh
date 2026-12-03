@@ -12,8 +12,8 @@ I'm a web designer and programmer passionate about building modern, responsive, 
 ## 🚀 My Projects
 
 - [Trisa Cafe](https://github.com/saleh-heydarzadeh/trisa-cafe)  
-  A responsive cafe website built with HTML and CSS.
 
 ## 🌐 Connect with me
 
-[LinkedIn](https://www.linkedin.com/in/saleh-heydarzadeh/) | [GitHub](https://github.com/saleh-heydarzadeh)
+[LinkedIn](https://www.linkedin.com/in/saleh-heydarzadeh/) 
+[GitHub](https://github.com/saleh-heydarzadeh)
