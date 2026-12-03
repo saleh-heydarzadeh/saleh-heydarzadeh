@@ -15,5 +15,5 @@ I'm a web designer and programmer passionate about building modern, responsive, 
 
 ## 🌐 Connect with me
 
-[LinkedIn](https://www.linkedin.com/in/saleh-heydarzadeh/) 
-[GitHub](https://github.com/saleh-heydarzadeh)
+- [LinkedIn](https://www.linkedin.com/in/saleh-heydarzadeh/)
+- [GitHub](https://github.com/saleh-heydarzadeh)
